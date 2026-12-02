@@ -12,7 +12,6 @@ In this video, I walk through the original app, review its strengths and weaknes
 
 ## Enhancements
 
-Coming soon:
 - [Enhancement One: Software Design and Engineering](enhancement-one.md)
-- Enhancement Two: Algorithms and Data Structures (coming soon)
+- [Enhancement Two: Algorithms and Data Structures](enhancement-two.md)
 - Enhancement Three: Databases (coming soon)
