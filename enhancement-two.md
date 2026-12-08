@@ -57,6 +57,6 @@ The old way grows with the inventory (O(n)), while the HashMap stays almost inst
 ## Code
 
 - [Original code (before enhancements)](code.md#original-code)
-- [Enhanced code](code.md#enhanced-code), including [InventoryRules.java](https://github.com/freechelle2002/freechelle2002.github.io/blob/main/code/enhanced/InventoryRules.java) and [SearchBenchmarkTest.java](https://github.com/freechelle2002/freechelle2002.github.io/blob/main/code/enhanced/test/SearchBenchmarkTest.java)
+- [Enhanced code](code.md#enhanced-code), including [InventoryRules.java](https://github.com/freechelle2002/freechelle2002.github.io/blob/main/enhanced_InventoryRules.java) and [SearchBenchmarkTest.java](https://github.com/freechelle2002/freechelle2002.github.io/blob/main/test_SearchBenchmarkTest.java)
 
 **AI Acknowledgment:** I used Claude (Anthropic) to walk me through the code changes step by step, provide code examples that I added to my project and tested myself, and help organize and word this page.

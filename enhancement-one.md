@@ -55,6 +55,6 @@ All 31 tests in the project passing in Android Studio:
 ## Code
 
 - [Original code (before enhancements)](code.md#original-code)
-- [Enhanced code](code.md#enhanced-code), including [InventoryRules.java](https://github.com/freechelle2002/freechelle2002.github.io/blob/main/code/enhanced/InventoryRules.java) and [InventoryRulesTest.java](https://github.com/freechelle2002/freechelle2002.github.io/blob/main/code/enhanced/test/InventoryRulesTest.java)
+- [Enhanced code](code.md#enhanced-code), including [InventoryRules.java](https://github.com/freechelle2002/freechelle2002.github.io/blob/main/enhanced_InventoryRules.java) and [InventoryRulesTest.java](https://github.com/freechelle2002/freechelle2002.github.io/blob/main/test_InventoryRulesTest.java)
 
 **AI Acknowledgment:** I used Claude (Anthropic) to walk me through the code changes step by step, provide code examples that I added to my project and tested myself, help troubleshoot the Android emulator, and help organize and word this page.

@@ -58,10 +58,10 @@ Each page includes the narrative, screenshots, how I used my instructor's feedba
 
 ## Documents (Word)
 
-- [Professional Self-Assessment](documents/CS499_Self_Assessment_Thompson.docx)
-- [Narrative: Enhancement One](documents/CS499_Final_Narrative1_Thompson.docx)
-- [Narrative: Enhancement Two](documents/CS499_Final_Narrative2_Thompson.docx)
-- [Narrative: Enhancement Three](documents/CS499_Final_Narrative3_Thompson.docx)
+- [Professional Self-Assessment](CS499_Self_Assessment_Thompson.docx)
+- [Narrative: Enhancement One](CS499_Final_Narrative1_Thompson.docx)
+- [Narrative: Enhancement Two](CS499_Final_Narrative2_Thompson.docx)
+- [Narrative: Enhancement Three](CS499_Final_Narrative3_Thompson.docx)
 
 ## Certificates
 

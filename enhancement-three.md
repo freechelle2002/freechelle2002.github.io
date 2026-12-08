@@ -54,6 +54,6 @@ My instructor suggested automated tests for incorrect passwords, duplicate usern
 ## Code
 
 - [Original code (before enhancements)](code.md#original-code)
-- [Enhanced code](code.md#enhanced-code), including [DatabaseHelper.java](https://github.com/freechelle2002/freechelle2002.github.io/blob/main/code/enhanced/DatabaseHelper.java) and [DatabaseHelperTest.java](https://github.com/freechelle2002/freechelle2002.github.io/blob/main/code/enhanced/test/DatabaseHelperTest.java)
+- [Enhanced code](code.md#enhanced-code), including [DatabaseHelper.java](https://github.com/freechelle2002/freechelle2002.github.io/blob/main/enhanced_DatabaseHelper.java) and [DatabaseHelperTest.java](https://github.com/freechelle2002/freechelle2002.github.io/blob/main/test_DatabaseHelperTest.java)
 
 **AI Acknowledgment:** I used Claude (Anthropic) to walk me through the code changes step by step, provide code examples that I added to my project and tested myself, and help organize and word this page.

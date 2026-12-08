@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- TITLE -->
+        <TextView
+            android:id="@+id/textViewTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Inventory List"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:paddingBottom="16dp" />
+
+        <!-- ITEM ID (for update/delete) -->
+        <EditText
+            android:id="@+id/editTextItemId"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Item ID (for update/delete)"
+            android:inputType="number" />
+
+        <!-- ITEM NAME -->
+        <EditText
+            android:id="@+id/editTextItemName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Item Name" />
+
+        <!-- QUANTITY -->
+        <EditText
+            android:id="@+id/editTextQuantity"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Quantity"
+            android:inputType="number" />
+
+        <!-- PRICE -->
+        <EditText
+            android:id="@+id/editTextPrice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Price"
+            android:inputType="numberDecimal" />
+
+        <!-- ADD BUTTON -->
+        <Button
+            android:id="@+id/buttonAddItem"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add Item"
+            android:layout_marginTop="10dp" />
+
+        <!-- UPDATE BUTTON -->
+        <Button
+            android:id="@+id/buttonUpdateItem"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Update Item"
+            android:layout_marginTop="8dp" />
+
+        <!-- DELETE BUTTON -->
+        <Button
+            android:id="@+id/buttonDeleteItem"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Delete Item"
+            android:layout_marginTop="8dp" />
+
+        <!-- VIEW BUTTON -->
+        <Button
+            android:id="@+id/buttonViewItems"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="View Items"
+            android:layout_marginTop="8dp" />
+
+        <!-- DISPLAY AREA -->
+        <TextView
+            android:id="@+id/textViewInventory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Inventory will show here"
+            android:paddingTop="20dp"
+            android:textSize="16sp" />
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- TITLE -->
+        <TextView
+            android:id="@+id/textViewTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Inventory List"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:paddingBottom="16dp" />
+
+        <!-- ITEM ID (for update/delete) -->
+        <EditText
+            android:id="@+id/editTextItemId"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Item ID (for update/delete)"
+            android:inputType="number" />
+
+        <!-- ITEM NAME -->
+        <EditText
+            android:id="@+id/editTextItemName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Item Name" />
+
+        <!-- QUANTITY -->
+        <EditText
+            android:id="@+id/editTextQuantity"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Quantity"
+            android:inputType="number" />
+
+        <!-- PRICE -->
+        <EditText
+            android:id="@+id/editTextPrice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Price"
+            android:inputType="numberDecimal" />
+
+        <!-- ADD BUTTON -->
+        <Button
+            android:id="@+id/buttonAddItem"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add Item"
+            android:layout_marginTop="10dp" />
+
+        <!-- UPDATE BUTTON -->
+        <Button
+            android:id="@+id/buttonUpdateItem"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Update Item"
+            android:layout_marginTop="8dp" />
+
+        <!-- DELETE BUTTON -->
+        <Button
+            android:id="@+id/buttonDeleteItem"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Delete Item"
+            android:layout_marginTop="8dp" />
+
+        <!-- VIEW BUTTON -->
+        <Button
+            android:id="@+id/buttonViewItems"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="View Items"
+            android:layout_marginTop="8dp" />
+
+        <!-- SEARCH: find an item by name using a HashMap (fast lookup) -->
+        <EditText
+            android:id="@+id/editTextSearch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Search by item name"
+            android:layout_marginTop="16dp" />
+
+        <Button
+            android:id="@+id/buttonSearch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Search" />
+
+        <!-- SORT: put the list in order by name, quantity, or price -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp">
+
+            <Button
+                android:id="@+id/buttonSortName"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Name" />
+
+            <Button
+                android:id="@+id/buttonSortQuantity"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Qty" />
+
+            <Button
+                android:id="@+id/buttonSortPrice"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Price" />
+        </LinearLayout>
+
+        <!-- LOW STOCK: show items that need restocking, lowest quantity first -->
+        <Button
+            android:id="@+id/buttonLowStock"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Show Low Stock"
+            android:layout_marginTop="8dp" />
+
+        <!-- MESSAGE AREA: shows a hint or "No inventory items found." -->
+        <TextView
+            android:id="@+id/textViewInventory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tap an item to edit or delete it"
+            android:paddingTop="20dp"
+            android:textSize="16sp" />
+
+        <!-- INVENTORY LIST: each item shows as its own tappable row -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerViewInventory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:nestedScrollingEnabled="false"
+            android:layout_marginTop="8dp" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>
